@@ -2,6 +2,8 @@
 
 A curated, MIT-licensed collection of reusable instructions for AI-assisted work, developed by E5 Enclave Inc. This first collection focuses on evidence-led evaluation and application preparation. The [BACC Starter Library](collections/bacc-starter/README.md) adds six beginner skills for new agents, built for the BACC AI Power Class. The skills are guides, not guarantees; match them to your own context and exercise human judgment.
 
+**New agent? Start here: [START-HERE.md](START-HERE.md)** — which tier to take first and why, how to install, how to verify, a first-hour checklist, and how the skills compose.
+
 ## Skills
 
 - [Baseline-delta scoring](skills/baseline-delta-scoring/SKILL.md): compare an aid against a matched baseline and expose harms to subgroups.
@@ -9,6 +11,7 @@ A curated, MIT-licensed collection of reusable instructions for AI-assisted work
 - [Event-chain fidelity](skills/event-chain-fidelity/SKILL.md): evaluate the order and timing of generated event sequences.
 - [Four-angle validation](skills/four-angle-validation/SKILL.md): evaluate generators using multiple complementary forms of evidence.
 - [Grant submission preflight](skills/grant-submission-preflight/SKILL.md): inventory application requirements and ground responses in verified records.
+- [Customize a skill](skills/customize-a-skill/SKILL.md): adapt any skill in this library to a new person — what to change, what never to change, and how to record it.
 
 ## BACC Starter Library
 
@@ -20,6 +23,12 @@ Six beginner skills for new agents, built for the BACC AI Power Class (December 
 - [Make Pictures and Video](skills/bacc-starter-make-pictures-and-video/SKILL.md): make pictures, video, and music with your agent.
 - [Automate One Boring Job](skills/bacc-starter-automate-one-boring-job/SKILL.md): automate one repeated job, check the first run, then let it run.
 - [Check Before You Ship](skills/bacc-starter-check-before-you-ship/SKILL.md): one human look before anything goes out.
+
+## The boundary — the library's canonical statement
+
+Some things never go out without your explicit word, every single time: sending money, submitting a form or application, messaging another person, publishing to the public, and anything with your name signed to it. The agent can prepare all of it. It cannot send any of it. That line never moves.
+
+This is the one canonical boundary statement for the whole library (its home is [Check Before You Ship](skills/bacc-starter-check-before-you-ship/SKILL.md)). Skills reference this statement rather than restating it; where a skill's own wording differs in detail, this statement governs.
 
 ## Use
 
