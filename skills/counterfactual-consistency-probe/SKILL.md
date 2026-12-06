@@ -3,7 +3,7 @@ name: counterfactual-consistency-probe
 description: "Test a model, simulator, or plan by changing **exactly one intervention** and rerunning: the outputs should move in the plausible direction, by a plausible amount, and everything the intervention should not touch should stay untouched. A failed probe limits confidence in the tested conditions; a pass does not prove causal understanding."
 license: MIT
 metadata:
-  version: 1.0.0
+  version: "1.1.0"
 ---
 
 # Counterfactual Consistency Probe
@@ -12,7 +12,7 @@ metadata:
 Test a model, simulator, or plan by changing **exactly one intervention** and rerunning: the outputs should move in the plausible direction, by a plausible amount, and everything the intervention should not touch should stay untouched. A failed probe limits confidence in the tested conditions; a pass does not prove causal understanding.
 
 ## When to use
-- Validating simulators and generators (angle (iii) of `four-angle-validation`).
+- Validating simulators and generators (angle (iii) of [four-angle-validation](../four-angle-validation/SKILL.md)).
 - Stress-testing plans and forecasts before committing to them: "what changes if this one input changes?"
 
 ## When not to use
@@ -28,7 +28,7 @@ Test a model, simulator, or plan by changing **exactly one intervention** and re
 6. Record per-intervention verdicts. Implausible movement is a finding about the system under test, never about the probe.
 
 ## Output contract
-- The probe report: per intervention — baseline vs counterfactual outputs, direction/magnitude/invariance/consistency verdicts against the pre-stated lines.
+- The probe report: per intervention — baseline vs counterfactual outputs, direction/magnitude/invariance/consistency verdicts against the pre-stated lines. A worked example on a non-simulator subject — stress-testing a household budget plan — ships with this skill: [worked-example.md](assets/worked-example.md).
 
 ## Failure modes
 - **Two changes at once.** The movement can no longer be attributed; the probe is void.

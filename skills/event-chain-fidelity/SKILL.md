@@ -3,7 +3,7 @@ name: event-chain-fidelity
 description: "For generated sequences — plans, trajectories, simulations, narratives of events — pointwise accuracy is not enough. The chain itself must match reality's structure: the same events, **in the same order**, with phases progressing coherently and triggers firing at approximately the right times and values. This skill grades the chain, not just the points."
 license: MIT
 metadata:
-  version: 1.0.0
+  version: "1.1.0"
 ---
 
 # Event-Chain Fidelity
@@ -13,7 +13,7 @@ For generated sequences — plans, trajectories, simulations, narratives of even
 
 ## When to use
 - Evaluating any sequential generation against grounded reference sequences.
-- As angle (i) of `four-angle-validation`.
+- As angle (i) of [four-angle-validation](../four-angle-validation/SKILL.md).
 
 ## When not to use
 - For unordered outputs (sets, single values) — there is no chain to grade.
@@ -32,7 +32,7 @@ For generated sequences — plans, trajectories, simulations, narratives of even
 6. Feed divergence points and their classes into the residual history (in your experiment log).
 
 ## Output contract
-- The chain scorecard: per-chain and aggregate recall/precision, order agreement, trigger deviations (mean and max), against tolerances stated before scoring.
+- The chain scorecard: per-chain and aggregate recall/precision, order agreement, trigger deviations (mean and max), against tolerances stated before scoring. A scorecard template with simple scoring guidance ships with this skill: [chain-scorecard.md](assets/chain-scorecard.md).
 - The first-divergence list, by chain.
 
 ## Failure modes

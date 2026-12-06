@@ -3,7 +3,7 @@ name: baseline-delta-scoring
 description: "An aid — a reference, a scaffold, a second method, retrieved context, an extra agent, a protocol beat — earns its place only if aided performance **beats the unaided baseline on identical items**. The score is the delta: **r = error_baseline − error_aided**. Positive delta keeps the aid. A sustained negative delta can support removing it; uncertain results call for more data and consideration of safety, cost, and other relevant outcomes."
 license: MIT
 metadata:
-  version: 1.0.0
+  version: "1.0.0"
 ---
 
 # Baseline-Delta Scoring
@@ -28,7 +28,7 @@ An aid — a reference, a scaffold, a second method, retrieved context, an extra
 6. Re-run when the items, the model, or the aid itself changes. A delta is a property of a configuration, not of an idea.
 
 ## Output contract
-- The delta table: per-item and aggregate error for baseline and aided arms, the computed r, the stratum breakdown, and the disposition (keep / cut / more data).
+- The delta table: per-item and aggregate error for baseline and aided arms, the computed r, the stratum breakdown, and the disposition (keep / cut / more data). A worked delta table ships with this skill: [delta-table.example.md](assets/delta-table.example.md).
 
 ## Failure modes
 - **Different items per arm.** The classic rigged comparison. If the aided arm got easier items, the delta is fiction.
