@@ -36,6 +36,14 @@ Once it works, put it on a schedule: every morning, every Friday, the first of t
 
 The agent never sends money, never submits a form, never signs anything, and never messages another person — without your word, every time. Those are your hands, not its hands.
 
+## Tailor it to their actual routine
+
+No two people do the same job the same way. Before you automate anything, learn how this person actually does it:
+
+- Read their notes and their earlier messages. Ask how they do it today, in their words — then write the steps from their answer, not from a template.
+- Fit their tools and their hours. A job that runs at 6 AM for one person runs Friday night for another. Ask when they want it.
+- Keep their words in the output. If they call it "the weekly list," the result is called "the weekly list."
+
 ## Try it now
 
 Name your one boring job. Write its steps on paper — five to ten lines. Hand the steps to your agent and watch the first run. That paper is your first automation, and it works because you wrote it.

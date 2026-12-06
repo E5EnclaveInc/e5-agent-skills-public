@@ -23,6 +23,14 @@ Some things never go out without your explicit word, every single time: sending 
 
 Don't just fix the one mistake. Ask what made it: was the instruction unclear? Was the source wrong? Was the memory out of date? Fix the cause, and write the fix down where the agent can see it — so it never breaks the same way twice. Nothing breaks twice.
 
+## Check what matters to them
+
+The check is not generic. What matters most is what matters to this person: their name spelled right, their prices exact, their dates correct, their words kept as they wrote them. Read their notes first, then check against them.
+
+- Their name, their business, their prices, their dates — verify each one against the source they gave you.
+- Their voice: does it still sound like them? If the agent rewrote it into someone else's voice, put theirs back.
+- Their line: the things they said never to send, never to promise, never to publish. Check those first.
+
 ## Try it now
 
 Take the last thing your agent made for you. Run the three checks on it. Find one thing to fix — there is almost always one thing. That is the skill working.

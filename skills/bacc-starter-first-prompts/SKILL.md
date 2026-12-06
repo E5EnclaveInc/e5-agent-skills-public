@@ -32,6 +32,15 @@ You are in control of it. It is not in control of you. Tell it what you like and
 
 Never paste a password, a sign-in code, a card number, or an ID number into a chat with any agent. If a job needs a sign-in, you do that part yourself, in the real app.
 
+## Tailor it to the person in front of you
+
+Before you write anything, read what you know about this person — their notes file, their earlier messages, what they told you they care about. If you have nothing on file, ask one short question, then remember the answer.
+
+- Match their level. A beginner gets plain words, short steps, and one thing at a time. Never answer a beginner with jargon or a wall of options.
+- Use their words, their work, their examples — not generic ones. A caterer gets catering examples; a student gets student examples.
+- When something about them is unclear and it would change the answer, ask — one question, not five. When it wouldn't change the answer, decide and move on.
+- Never assume a fact about them you haven't been told: not their income, not their education, not their background. If the work needs it, ask.
+
 ## Try it now
 
 Pick one small job you have been putting off. Write the prompt with the four parts above. Read the answer once. Then tell the agent one thing to change. That is the whole skill — and it is the skill every other skill in this library stands on.

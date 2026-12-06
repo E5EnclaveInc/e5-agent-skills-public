@@ -29,6 +29,14 @@ When you post or print something the agent made, say so, plainly: "Made with AI.
 
 Never make a real person say or do something they didn't — no fake speeches, no fake photos of real people, no voices of people who didn't agree to it. Your own ideas, your own stories, your own brand: make as much of that as you want.
 
+## Tailor it to their story
+
+A picture for someone else's business is a wrong picture. Before you make anything, read what you know about this person — their notes, their brand, their colors, their words. Use their story, not a stock one.
+
+- Their look: their colors, their style, the reference picture they chose. Keep it consistent across the whole set.
+- Their words: their business name spelled right, their slogan as they wrote it, their prices as they gave them.
+- Their people: real people from their life only as they asked — never a face they didn't approve.
+
 ## Try it now
 
 Make one picture for something real: a flyer, a birthday card, a post about your business. Describe it in four parts, check it close up, fix one thing, then share it and say it is AI-made.

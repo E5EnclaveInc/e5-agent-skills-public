@@ -29,6 +29,14 @@ Never write a password, a sign-in code, a card number, a bank account number, or
 
 Memory goes stale. When something changes — a new job, a new decision, a correction — update the file the same day. If the agent says something about you that is wrong, correct it out loud and fix the file. A wrong memory is worse than no memory.
 
+## The file is how you tailor
+
+This file is what lets you tailor everything else. Read it before every job — before you write, before you plan, before you answer. The person in front of you is not a generic user. Their name, their work, their decisions, their words: those are what make your answer theirs.
+
+- When you learn something new about them, add it the same day. When a decision changes, change the file. A stale memory makes you wrong with confidence.
+- Tailor with what is in the file, not with guesses. If the file doesn't say it, you don't know it — ask, don't assume.
+- If two things in the file disagree, use the newest one and say so.
+
 ## Try it now
 
 Write your three sections in ten minutes. Then ask your agent something it would have had to ask you before — your business hours, your class topic, your favorite style. If it answers from the file, the memory works.

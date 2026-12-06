@@ -1,6 +1,6 @@
 # BACC Starter Library — Six Skills for New Agents
 
-Built for the BACC AI Power Class, December 6, 2026 — a first introduction to AI, for people who have at most used free ChatGPT or the $20 version of Claude. Each skill is a short, plain-language guide your agent can follow. No jargon, no assumed knowledge, every skill tryable on a phone.
+Built for the BACC AI Power Class, December 6, 2026 — a first introduction to AI, for people who have at most used free ChatGPT or the $20 version of Claude. Each skill is a short, plain-language guide your agent can follow. No jargon, no assumed knowledge, every skill tryable on a phone. Every skill tells the agent to tailor its work to the person using it: read what it knows about you first, match your level, use your words and your examples, and never assume a fact about you it hasn't been told.
 
 ## The six skills
 

@@ -27,6 +27,15 @@ On December 5, 2026, a five-hour conversation about economic parity — 48,688 w
 - Every fact carries its time. A claim without a timestamp is a guess.
 - The teacher checks the quiz. The person teaching reads every question and answer first — before the class, not during it.
 
+## Tailor the lesson to the room
+
+A study guide is not one-size-fits-all. Tailor it to the people who will study from it:
+
+- Use the room's own words. If the speakers said "splicers" and "$65 an hour," the guide says that — not a textbook's version of it.
+- Match their level. Beginners get plain explanations of every key word, short sentences, and one idea per paragraph.
+- Teach to their questions. If the room kept asking the same thing, that question leads the guide.
+- Read what you know about the learners first — their notes, their earlier messages. A guide for a jobs class reads differently from a guide for a history class, even from the same conversation.
+
 ## Try it now
 
 Take any recording you already have — a meeting, a class, a family story. Transcribe it, pick one theme, and make one study guide with five questions. Teach it to one person. That is the whole loop: talk, sort, teach, repeat.
