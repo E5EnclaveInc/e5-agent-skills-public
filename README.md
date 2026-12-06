@@ -4,6 +4,8 @@ A curated, MIT-licensed collection of reusable instructions for AI-assisted work
 
 **New agent? Start here: [START-HERE.md](START-HERE.md)** — which tier to take first and why, how to install, how to verify, a first-hour checklist, and how the skills compose.
 
+**Handing off work? [HANDOFF.md](HANDOFF.md)** — the beginner-friendly handoff method: the six-word envelope (ASK · CLAIMED · DONE · VERIFIED · BLOCKED · HANDOFF), a copy-paste template, and the checklists for both ends of a job.
+
 ## Skills
 
 - [Baseline-delta scoring](skills/baseline-delta-scoring/SKILL.md): compare an aid against a matched baseline and expose harms to subgroups.

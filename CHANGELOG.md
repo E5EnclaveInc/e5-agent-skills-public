@@ -2,6 +2,10 @@
 
 One line per change: the skill, the version, what changed, and why. Newest first.
 
+## 2026-12-06 — Handoff pass
+
+- **HANDOFF.md (new).** The handoff method as a proper front-door document, styled on the Chancellor project's README (`IAMGODIAM/chancellor`): badge row, the 60-second path, start-here links, the evidence section. Newbie-styled throughout: the six-word envelope (ASK · CLAIMED · DONE · VERIFIED · BLOCKED · HANDOFF) in plain words, a four-line copy-paste template, a filled example, and checklists for both ends of a job. Linked from README and START-HERE.
+
 ## 2026-12-06 — Practice pass (how the house actually works)
 
 Added on the Chairman's question — what does the working practice behind this library have that the library didn't? Reviewed: 2026-12-06.

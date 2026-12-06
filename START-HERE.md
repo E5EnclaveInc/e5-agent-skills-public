@@ -61,6 +61,10 @@ A skill that fails validation is not installed — fix the front matter before y
 | Claim Verification | Every reported result | A claim reaches your person as fact only after it passes the two-question gate: checked against the source, checked against the record. |
 | Decision Log | Every standing ruling | Decisions are recorded once, dated, append-only — later work reads the log instead of re-asking the question. |
 
+## How work changes hands
+
+Jobs in this library move by handoff: an ASK with what "done" looks like, a CLAIMED with the proof plan and the fallback, a DONE that is only a claim until a second seat stamps it VERIFIED. The full method — the six-word envelope, a copy-paste template, a worked example, and the checklists for both ends — lives in [HANDOFF.md](HANDOFF.md). Read it before your first real job changes hands.
+
 ## When a job needs a form
 
 If a job calls for a form of your own — intake, feedback, a waitlist, sign-ups — point it at the **E5 Form Protocol** (`@e5enclave/e5fp`, repository: `IAMGODIAM/e5-form-protocol`): define the form once and it runs on a Cloudflare Worker + D1 backend with an append-only EventLog, magic-link verification, Turnstile bot-gating, and fan-out to Telegram and agents. The root [README](README.md#forms--the-e5-form-protocol) carries the details. Forms other people run (a funder's portal, a program's application) are not yours to stand up — those you preflight, with the application skill above.
