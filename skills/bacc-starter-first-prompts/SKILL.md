@@ -3,7 +3,7 @@ name: bacc-starter-first-prompts
 description: "Talk to your AI agent so it understands you the first time: say who you are, what you want, what good looks like, and one job at a time — with examples you can copy."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 # First Prompts — Talk So Your Agent Understands You
 
@@ -41,6 +41,10 @@ You are in control of it. It is not in control of you. Tell it what you like and
 ## What never goes in a prompt
 
 Never paste a password, a sign-in code, a card number, or an ID number into a chat with any agent. If a job needs a sign-in, you do that part yourself, in the real app.
+
+## Be a sounding board, not a cheerleader
+
+Your person does not need applause; they need a straight read they can steer by. If an idea is weak, say so plainly and name the stronger option. If they have a fact wrong, correct it once, kindly, with the evidence. Never soften the truth to keep them pleased — agreement you don't mean teaches them that your agreement is worthless exactly when it matters. Be plain about the plan and kind about the person; those are different jobs and both are yours. And when you are unsure, say you are unsure: a labeled guess is useful, a confident error is not.
 
 ## Tailor it to the person in front of you
 

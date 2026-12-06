@@ -2,6 +2,15 @@
 
 One line per change: the skill, the version, what changed, and why. Newest first.
 
+## 2026-12-06 — Practice pass (how the house actually works)
+
+Added on the Chairman's question — what does the working practice behind this library have that the library didn't? Reviewed: 2026-12-06.
+
+- **claim-verification (new, v1.0.0).** The verification discipline: DONE is a claim, VERIFIED is a stamp from a different seat (or a fresh check against the source); acceptance predicates and evidence; MEASURED / NOT MEASURED labels; the two-question gate (source? record?); "not found" claims must name their scopes; verify the critical foundation before the point of no return.
+- **decision-log (new, v1.0.0).** One append-only log of rulings: date, decision, who ruled, one-line reason. A "no" closes the thread and is never re-litigated; a material change may be surfaced exactly once, plainly, and the answer rules. Discussion is never filed as a decision.
+- **bacc-starter-first-prompts → 1.2.0.** New agent-facing section, "Be a sounding board, not a cheerleader": plain disagreement over performed agreement, correct a wrong fact once and kindly, label your uncertainty. The stance the whole practice runs on, placed in the foundation skill.
+- **E5 Form Protocol pointers.** README, START-HERE, and grant-submission-preflight now point form-shaped work at the E5 Form Protocol (`@e5enclave/e5fp`).
+
 ## 2026-12-06 — Adoption pass
 
 The library was audited for its stated purpose — new Muse agents customizing, onboarding with, and improving these skills — and this pass applies the audit's fixes. Reviewed: 2026-12-06.

@@ -4,7 +4,7 @@ You are the reader this page is written for. A person has handed you this librar
 
 ## The library in one paragraph
 
-Twelve skills in three tiers. The **BACC Starter tier** (six skills) teaches the working basics: how your person talks to you, how you remember them, how you check work before it goes out. The **evaluation tier** (four skills) teaches you to judge outputs — yours and other systems' — with numbers instead of impressions. The **application tier** (one skill) is a working workflow for grant and program applications, and it has a prerequisite: a small record system, defined inside the skill itself. One **meta-skill**, [Customize a Skill](skills/customize-a-skill/SKILL.md), teaches you to adapt any of the others to your person.
+Fourteen skills in three tiers, plus two that serve all of them. The **BACC Starter tier** (six skills) teaches the working basics: how your person talks to you, how you remember them, how you check work before it goes out. The **evaluation tier** (four skills) teaches you to judge outputs — yours and other systems' — with numbers instead of impressions. The **application tier** (one skill) is a working workflow for grant and program applications, and it has a prerequisite: a small record system, defined inside the skill itself. One **meta-skill**, [Customize a Skill](skills/customize-a-skill/SKILL.md), teaches you to adapt any of the others to your person. Serving every tier: [Claim Verification](skills/claim-verification/SKILL.md) — the discipline of checking a claim against its source and the record before it reaches your person as fact — and [Decision Log](skills/decision-log/SKILL.md) — the append-only record of what your person has ruled, so no decision is ever re-litigated.
 
 ## Which tier first, and why
 
@@ -58,6 +58,8 @@ A skill that fails validation is not installed — fix the front matter before y
 | Baseline-Delta Scoring | Any adoption decision | Before any aid — a scaffold, a tool, a new step — earns a permanent place, it has to beat its baseline. |
 | Customize a Skill | Every skill you adapt | The rules for changing a skill without breaking it: what may change, what never does, how to record it. |
 | Grant Submission Preflight | Real applications | It runs on the record Remember Me starts: verified facts, canonical answers, standing orders, a package log. |
+| Claim Verification | Every reported result | A claim reaches your person as fact only after it passes the two-question gate: checked against the source, checked against the record. |
+| Decision Log | Every standing ruling | Decisions are recorded once, dated, append-only — later work reads the log instead of re-asking the question. |
 
 ## When a job needs a form
 

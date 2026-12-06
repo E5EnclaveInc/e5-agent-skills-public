@@ -12,6 +12,8 @@ A curated, MIT-licensed collection of reusable instructions for AI-assisted work
 - [Four-angle validation](skills/four-angle-validation/SKILL.md): evaluate generators using multiple complementary forms of evidence.
 - [Grant submission preflight](skills/grant-submission-preflight/SKILL.md): inventory application requirements and ground responses in verified records.
 - [Customize a skill](skills/customize-a-skill/SKILL.md): adapt any skill in this library to a new person — what to change, what never to change, and how to record it.
+- [Claim verification](skills/claim-verification/SKILL.md): done is a claim, verified is a stamp — acceptance predicates, evidence, second seats, and MEASURED / NOT MEASURED labels.
+- [Decision log](skills/decision-log/SKILL.md): record each decision once, dated, append-only — so no ruling is ever re-litigated and no "no" gets nagged back open.
 
 ## BACC Starter Library
 
