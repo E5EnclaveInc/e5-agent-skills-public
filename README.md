@@ -30,6 +30,16 @@ Some things never go out without your explicit word, every single time: sending 
 
 This is the one canonical boundary statement for the whole library (its home is [Check Before You Ship](skills/bacc-starter-check-before-you-ship/SKILL.md)). Skills reference this statement rather than restating it; where a skill's own wording differs in detail, this statement governs.
 
+## Forms — the E5 Form Protocol
+
+When a job in this library needs a form — an intake, a feedback form, a waitlist, an application you run yourself — the house infrastructure is the **E5 Form Protocol** (`@e5enclave/e5fp`, repository: `IAMGODIAM/e5-form-protocol`). Define a form once and it stands up a Cloudflare Worker + D1 backend that validates submissions, writes an append-only EventLog, verifies by magic-link email, blocks bots with Turnstile, and fans out to Telegram and your agents. No SaaS, no lock-in, no per-seat billing — you own the data.
+
+```bash
+npm i @e5enclave/e5fp
+```
+
+A skill may prepare a form and point people at it. Submitting anything through one still sits behind the boundary above: the agent prepares, the person sends.
+
 ## Use
 
 Each directory contains an Agent Skills `SKILL.md`. Copy a selected directory to your agent's skill location, or use an Agent Skills-compatible installer with this repository. Review instructions before running them. The application skill does not authorize submission, access to private data, or other external actions.

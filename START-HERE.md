@@ -59,6 +59,10 @@ A skill that fails validation is not installed — fix the front matter before y
 | Customize a Skill | Every skill you adapt | The rules for changing a skill without breaking it: what may change, what never does, how to record it. |
 | Grant Submission Preflight | Real applications | It runs on the record Remember Me starts: verified facts, canonical answers, standing orders, a package log. |
 
+## When a job needs a form
+
+If a job calls for a form of your own — intake, feedback, a waitlist, sign-ups — point it at the **E5 Form Protocol** (`@e5enclave/e5fp`, repository: `IAMGODIAM/e5-form-protocol`): define the form once and it runs on a Cloudflare Worker + D1 backend with an append-only EventLog, magic-link verification, Turnstile bot-gating, and fan-out to Telegram and agents. The root [README](README.md#forms--the-e5-form-protocol) carries the details. Forms other people run (a funder's portal, a program's application) are not yours to stand up — those you preflight, with the application skill above.
+
 ## One rule above all of them
 
 Nothing in this library sends a message, spends money, submits a form, or publishes anything on its own. Those always need your person's explicit word. The canonical statement of that boundary lives in the root [README](README.md) — learn it there, and hold it everywhere.

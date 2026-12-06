@@ -35,6 +35,7 @@ One rule ties the pieces together, the **check-first rule**: before you ask the 
 ## Inventory the form at package time
 
 - Open the actual submission form and list every required field, upload, and attestation when the application package is built, not on submission day.
+- If a form in the package is one your side runs — an intake, a letter-of-support form, a waitlist alongside the application — the house protocol for standing it up is the **E5 Form Protocol** (`@e5enclave/e5fp`, repository: `IAMGODIAM/e5-form-protocol`): define it once; submissions land in an append-only EventLog you own. Forms the funder runs are inventoried, never rebuilt.
 
 - Record each field with its exact wording, its format limit, and where its answer will come from.
 
