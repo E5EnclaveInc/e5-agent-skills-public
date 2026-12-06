@@ -1,0 +1,28 @@
+---
+name: bacc-starter-check-before-you-ship
+description: "Check anything before it goes out: read it back against the source, verify names, numbers, and dates, and give it one human look before sending or publishing."
+license: MIT
+metadata:
+  version: "1.0.0"
+---
+# Check Before You Ship — One Human Look Before Anything Goes Out
+
+Your agent can write fast. Fast is not the same as right. Before anything leaves your hands — a message, a flyer, a post, a form — give it one human look. This skill is the whole check, and it takes two minutes.
+
+## The three checks
+
+1. **Read it back.** Read the whole thing once, out loud if you can. Does it say what you meant? Is anything missing? Is anything in there you didn't ask for?
+2. **Verify the facts.** Check every name, number, and date against the source it came from. A price, a phone number, a date, a name spelled right — these are the things that break trust when they are wrong. If the source doesn't say it, take it out.
+3. **One human look.** You are the last eyes. Not the agent, not a second agent — you. If it would embarrass you to send it, don't send it. Fix it first.
+
+## The gates — your word only
+
+Some things never go out without your explicit word, every single time: sending money, submitting a form or application, messaging another person, publishing to the public, and anything with your name signed to it. The agent can prepare all of it. It cannot send any of it. That line never moves.
+
+## When it is wrong
+
+Don't just fix the one mistake. Ask what made it: was the instruction unclear? Was the source wrong? Was the memory out of date? Fix the cause, and write the fix down where the agent can see it — so it never breaks the same way twice. Nothing breaks twice.
+
+## Try it now
+
+Take the last thing your agent made for you. Run the three checks on it. Find one thing to fix — there is almost always one thing. That is the skill working.

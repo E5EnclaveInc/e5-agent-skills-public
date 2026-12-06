@@ -1,0 +1,34 @@
+---
+name: bacc-starter-remember-me
+description: "Give your agent a memory it can use: one notes file with who you are, what you care about, and what you decided — and a hard line on what never goes in it."
+license: MIT
+metadata:
+  version: "1.0.0"
+---
+# Remember Me — Give Your Agent a Memory
+
+An agent without a memory starts over every time. You repeat yourself, it repeats its mistakes. One notes file fixes that. Keep it short — the agent reads it every time you talk.
+
+## The file
+
+Keep one plain notes file. Call it `my-notes.md` or whatever you like. Put it where your agent can read it. Three short sections are enough:
+
+- **About me.** Your name, what you do, where you live if it matters for the work. One paragraph.
+- **What I care about.** The things that should shape its answers: your business, your class, your family, your goals. A few lines each.
+- **Decisions.** What you already decided, so it never asks you again. "We use the gold and purple colors." "Prices go on the flyer last." "No messages sent without my word."
+
+## What to save
+
+Save the things that last: who you are, what matters to you, decisions you made, and how past jobs turned out. When the agent does something well, write down what made it work. When it gets something wrong, write down the fix — so it never breaks the same way twice.
+
+## What NEVER goes in the file
+
+Never write a password, a sign-in code, a card number, a bank account number, or an ID number in your notes. If a job needs one of those, you handle that part yourself. Memory is for understanding you, not for holding your keys.
+
+## Keep it true
+
+Memory goes stale. When something changes — a new job, a new decision, a correction — update the file the same day. If the agent says something about you that is wrong, correct it out loud and fix the file. A wrong memory is worse than no memory.
+
+## Try it now
+
+Write your three sections in ten minutes. Then ask your agent something it would have had to ask you before — your business hours, your class topic, your favorite style. If it answers from the file, the memory works.

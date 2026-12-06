@@ -1,6 +1,6 @@
 # E5 Agent Skills — Public Collection
 
-A curated, MIT-licensed collection of reusable instructions for AI-assisted work, developed by E5 Enclave Inc. This first collection focuses on evidence-led evaluation and application preparation. The skills are guides, not guarantees; match them to your own context and exercise human judgment.
+A curated, MIT-licensed collection of reusable instructions for AI-assisted work, developed by E5 Enclave Inc. This first collection focuses on evidence-led evaluation and application preparation. The [BACC Starter Library](collections/bacc-starter/README.md) adds six beginner skills for new agents, built for the BACC AI Power Class. The skills are guides, not guarantees; match them to your own context and exercise human judgment.
 
 ## Skills
 
@@ -9,6 +9,17 @@ A curated, MIT-licensed collection of reusable instructions for AI-assisted work
 - [Event-chain fidelity](skills/event-chain-fidelity/SKILL.md): evaluate the order and timing of generated event sequences.
 - [Four-angle validation](skills/four-angle-validation/SKILL.md): evaluate generators using multiple complementary forms of evidence.
 - [Grant submission preflight](skills/grant-submission-preflight/SKILL.md): inventory application requirements and ground responses in verified records.
+
+## BACC Starter Library
+
+Six beginner skills for new agents, built for the BACC AI Power Class (December 6, 2026). Plain language, no jargon, every skill tryable on a phone. See the [library README](collections/bacc-starter/README.md).
+
+- [First Prompts](skills/bacc-starter-first-prompts/SKILL.md): talk to your agent so it understands you the first time.
+- [Remember Me](skills/bacc-starter-remember-me/SKILL.md): give your agent a memory it can use.
+- [Turn Talk Into Lessons](skills/bacc-starter-turn-talk-into-lessons/SKILL.md): turn any long conversation into a class.
+- [Make Pictures and Video](skills/bacc-starter-make-pictures-and-video/SKILL.md): make pictures, video, and music with your agent.
+- [Automate One Boring Job](skills/bacc-starter-automate-one-boring-job/SKILL.md): automate one repeated job, check the first run, then let it run.
+- [Check Before You Ship](skills/bacc-starter-check-before-you-ship/SKILL.md): one human look before anything goes out.
 
 ## Use
 

@@ -1,0 +1,41 @@
+---
+name: bacc-starter-automate-one-boring-job
+description: "Automate one boring, repeated job: write the steps down once, hand the steps to your agent, check the first run yourself, then let it run on a schedule."
+license: MIT
+metadata:
+  version: "1.0.0"
+---
+# Automate One Boring Job — Pick One, Write It Down, Let It Run
+
+Don't automate everything. Automate one boring job — the one you do the same way every week and wish you didn't have to. One job, done well, teaches you the pattern. Then you can do a second.
+
+## Pick one job
+
+Good first jobs: a weekly reminder, a regular post, sorting new photos, a summary of the week's messages, a list of what is due. Bad first jobs: anything with money, anything that sends messages to other people, anything you haven't done by hand at least three times. If you can't do it yourself yet, you can't teach it.
+
+## Write the steps down
+
+Before the agent touches it, write the job as numbered steps, the way you'd explain it to a friend:
+
+1. Look here for the new items.
+2. Keep the ones from this week.
+3. Put them in this order.
+4. Save the result here, with today's date on it.
+
+Then write what "done" looks like: "A one-page list, saved, with the date on top." If you can't say what done looks like, the job isn't ready to automate.
+
+## Check the first run yourself
+
+Run it once, with you watching. Read the whole result. Fix the steps where it went wrong — fix the steps, not just that one result, so it doesn't break the same way next week. Only when the first run is right do you let it run on its own.
+
+## Let it run on a schedule
+
+Once it works, put it on a schedule: every morning, every Friday, the first of the month. The agent does it, you check it when it lands. You are still the one who decides it is right.
+
+## What the agent never does alone
+
+The agent never sends money, never submits a form, never signs anything, and never messages another person — without your word, every time. Those are your hands, not its hands.
+
+## Try it now
+
+Name your one boring job. Write its steps on paper — five to ten lines. Hand the steps to your agent and watch the first run. That paper is your first automation, and it works because you wrote it.
