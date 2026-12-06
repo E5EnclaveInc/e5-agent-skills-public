@@ -3,15 +3,19 @@ name: bacc-starter-remember-me
 description: "Give your agent a memory it can use: one notes file with who you are, what you care about, and what you decided — and a hard line on what never goes in it."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 # Remember Me — Give Your Agent a Memory
 
-An agent without a memory starts over every time. You repeat yourself, it repeats its mistakes. One notes file fixes that. Keep it short — the agent reads it every time you talk.
+## Voices in this skill
+
+Two voices speak in this skill. Lines addressed to **you, the agent** are your instructions — most of this skill is written to you. A part marked **Say:** is written for your person: it teaches them something, or gives them words to use. Pass the idea on in your own voice; don't just read it aloud. Sections with a never-list or a gate are rules — they bind you no matter which voice surrounds them.
+
+**Say:** An agent without a memory starts over every time. You repeat yourself, it repeats its mistakes. One notes file fixes that. Keep it short — the agent reads it every time you talk.
 
 ## The file
 
-Keep one plain notes file. Call it `my-notes.md` or whatever you like. Put it where your agent can read it. Three short sections are enough:
+Keep one plain notes file. Call it `my-notes.md` or whatever you like. Put it where your agent can read it — pick one fixed place, like a `notes` folder in your workspace, and always use the same file, so the memory is always where you both expect it. Three short sections are enough. A filled example ships with this skill: [my-notes.example.md](assets/my-notes.example.md).
 
 - **About me.** Your name, what you do, where you live if it matters for the work. One paragraph.
 - **What I care about.** The things that should shape its answers: your business, your class, your family, your goals. A few lines each.
@@ -38,5 +42,7 @@ This file is what lets you tailor everything else. Read it before every job — 
 - If two things in the file disagree, use the newest one and say so.
 
 ## Try it now
+
+> **Say:** This part is written for your person.
 
 Write your three sections in ten minutes. Then ask your agent something it would have had to ask you before — your business hours, your class topic, your favorite style. If it answers from the file, the memory works.

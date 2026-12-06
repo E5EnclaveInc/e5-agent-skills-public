@@ -3,13 +3,19 @@ name: bacc-starter-first-prompts
 description: "Talk to your AI agent so it understands you the first time: say who you are, what you want, what good looks like, and one job at a time — with examples you can copy."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 # First Prompts — Talk So Your Agent Understands You
 
-Your agent is not a mind reader. It is a helper that does its best work when you tell it four things. Use this every time you start a job.
+## Voices in this skill
+
+Two voices speak in this skill. Lines addressed to **you, the agent** are your instructions — most of this skill is written to you. A part marked **Say:** is written for your person: it teaches them something, or gives them words to use. Pass the idea on in your own voice; don't just read it aloud. Sections with a never-list or a gate are rules — they bind you no matter which voice surrounds them.
+
+**Say:** Your agent is not a mind reader. It is a helper that does its best work when you tell it four things. Use this every time you start a job.
 
 ## The four parts of a good prompt
+
+> **Say:** This part is written for your person.
 
 1. **Who you are.** One line. "I run a small catering business in Miami." "I am a student writing my first resume."
 2. **What you want.** One job, in plain words. "Write a flyer." "Explain this bill in simple words." Not three jobs at once.
@@ -18,6 +24,8 @@ Your agent is not a mind reader. It is a helper that does its best work when you
 
 ## A good prompt and a weak one
 
+> **Say:** This part is written for your person.
+
 Weak: "Make me something about my business."
 
 Good: "I run a small catering business in Miami. Write a one-page flyer for a holiday menu. Friendly tone, short sentences, prices I will fill in later."
@@ -25,6 +33,8 @@ Good: "I run a small catering business in Miami. Write a one-page flyer for a ho
 The good one works because it says who, what, and what good looks like.
 
 ## Train it first
+
+> **Say:** This part is written for your person.
 
 You are in control of it. It is not in control of you. Tell it what you like and what you don't like, what to do and what never to do. When it gets something wrong, don't start over — say exactly what to change: "Shorter." "Friendlier." "Take out the second paragraph." It learns from the correction.
 
@@ -42,5 +52,7 @@ Before you write anything, read what you know about this person — their notes 
 - Never assume a fact about them you haven't been told: not their income, not their education, not their background. If the work needs it, ask.
 
 ## Try it now
+
+> **Say:** This part is written for your person.
 
 Pick one small job you have been putting off. Write the prompt with the four parts above. Read the answer once. Then tell the agent one thing to change. That is the whole skill — and it is the skill every other skill in this library stands on.
