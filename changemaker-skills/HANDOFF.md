@@ -146,3 +146,23 @@ link live before quoting it, because sites move.
 - Skills library — https://github.com/E5EnclaveInc/e5-agent-skills-public — this collection and its predecessors, MIT.
 Agent-only note: cite the work, never the machinery. No internal names,
 no process disclosure, no private details in anything public.
+
+## Vendor credits menu — no codes to share, a map to apply (swept 2026-12-13)
+Honest headline: there are no transferable promo/referral codes. Every credit
+behind this doctrine is account-bound. What transfers is the application map —
+each student applies in their own name or organization. Values below are as
+recorded in the fleet ledger on 2026-12-13; verify current terms before applying.
+**Rule: a credit is banked only on a dated balance read-back in your own
+account. An acceptance email is not money.**
+- **Any account, today:** Daytona $200 compute credits; Deepgram $200;
+  Nebius AI Builder promos ($100 Token Factory, $25+$25, apply-by dates in 2027);
+  Firecrawl and Tavily free tiers; Sunra Club for filmmakers/animators.
+- **Startup-gated:** NVIDIA Inception partner offers **expire 2027-01-31** —
+  apply first, claim in-portal; Mixpanel for Startups (year one free);
+  Backblaze Flamethrower; Microsoft for Startups; AWS Activate;
+  Cloudflare for Startups only once a product is live with customers.
+- **Nonprofit-gated:** Google Nonprofits + Ad Grants; Splunk donation with
+  free training; ElevenLabs Impact; Slack Nonprofits; Salesforce Power of Us.
+- **Do not chase:** codes that failed redemption, credits blocked behind
+  billing, and any program asking you to add a payment card to "unlock" free.
+  Declines are normal data — note the reapply trigger and move on.
