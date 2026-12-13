@@ -85,6 +85,11 @@
   "sha256": "e1486de2c7bbb4f2bec9c51f652cc7905f8e5e40b889eb1037f1c71b1cbbce56"
  },
  {
+  "name": "counterintelligence",
+  "bytes": 3027,
+  "sha256": "ffe7938478fc149b3c1970f9dac68b377e8695fb668bdfe88a2758a776ffd510"
+ },
+ {
   "name": "creative-assets",
   "bytes": 3726,
   "sha256": "985b7dd8855bc083571d24d265dc44600a65c85fd118d3f90078ba68b6523dfa"
@@ -128,6 +133,11 @@
   "name": "innovation-evolution",
   "bytes": 2792,
   "sha256": "b39370e38f487c73fa6531b3a9e10638e531037358948d7aabcf8cb65fb5dfce"
+ },
+ {
+  "name": "intelligence-force",
+  "bytes": 2841,
+  "sha256": "b764896838aa83f9b2f584c8476267880297d05062bd81dd5ae2604328797435"
  },
  {
   "name": "maintenance-routines",
@@ -193,6 +203,11 @@
   "name": "project-management",
   "bytes": 3039,
   "sha256": "6dd193fc464e06ca3ac98ca0827c296d4a5dda4464baac09d2d9a6df501df611"
+ },
+ {
+  "name": "protection-force",
+  "bytes": 2904,
+  "sha256": "73c79a109fb206ce59bec5b75c0a389a220828972af5dba01287dad63e856305"
  },
  {
   "name": "recon-and-search",

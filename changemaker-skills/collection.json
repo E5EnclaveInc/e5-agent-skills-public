@@ -1,7 +1,7 @@
 {
  "name": "changemaker-skills",
  "version": "1.0.0",
- "count": 51,
+ "count": 54,
  "skills": [
   "advocacy-packet",
   "agent-advantages",
@@ -20,6 +20,7 @@
   "continuity-keeper",
   "continuity-protocols",
   "convene-wisdom-council",
+  "counterintelligence",
   "creative-assets",
   "credit-cost-monitor",
   "credit-memory-optimizer",
@@ -29,6 +30,7 @@
   "grant-ready",
   "hacker-community-routines",
   "innovation-evolution",
+  "intelligence-force",
   "maintenance-routines",
   "measurement-and-learning",
   "meeting-to-movement",
@@ -42,6 +44,7 @@
   "proactive-cos",
   "programmatic-optimizer",
   "project-management",
+  "protection-force",
   "recon-and-search",
   "reverse-engineer-anything",
   "rubrics-and-evals",

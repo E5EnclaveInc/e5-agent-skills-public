@@ -1,8 +1,8 @@
-# Changemaker Skills — 51 skills, 7 houses
+# Changemaker Skills — 54 skills, 7 houses
 
 For folks running change-making organizations, across entity and user types. Battle-tested operating doctrine, written plain, phone-first, $0 first. Design notes ship as DESIGN.md.
 
-Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and worked examples currently cover 5 of 51 skills. Expanding examples to every skill is the v1.1 program.
+Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and worked examples currently cover 5 of 54 skills. Expanding examples to every skill is the v1.1 program.
 
 **Start here (first Sunday):** chief-of-staff → continuity-keeper → sourced-research → blueprint-builder → advocacy-packet. Everything else as your work demands.
 
@@ -17,9 +17,10 @@ Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and 
 - [project-management](project-management/SKILL.md) — Run projects as task graphs, not calendars: spec first, ready frontier, sprint-sized tasks, gates that pass or fail, blockers named early, and after-action reports instead of status theater.
 - [staff-the-plan](staff-the-plan/SKILL.md) — Take any plan as PM or chief of staff and staff it: decide what needs an owner, create side-chat desks that own pieces end to end, verify their work independently, and know exactly what reports back to you.
 
-## Evidence (5)
+## Evidence (6)
 - [advocacy-packet](advocacy-packet/SKILL.md) — Turn a concern into a decision-maker-ready packet: one-page brief, timeline, evidence index, specific ask with deadline, and a diplomatic letter draft.
 - [claim-checker](claim-checker/SKILL.md) — Verify done-claims with a second seat or a fresh check against the source; label numbers measured or not measured, with N.
+- [intelligence-force](intelligence-force/SKILL.md) — Recon before claims: live asset first, absence claims scoped to records actually searched, evidence polled from every desk before decisions, drift watched with unknowns escalated.
 - [recon-and-search](recon-and-search/SKILL.md) — Run recon before action: open the live asset first, search memory, files, web, and community sources in parallel, and return sourced findings with scope named.
 - [reverse-engineer-anything](reverse-engineer-anything/SKILL.md) — Understand any system you lawfully hold — app, site, process, device — by observation and clean-room rebuild, never by lifting what is not yours.
 - [sourced-research](sourced-research/SKILL.md) — Research an issue affecting your community with verified facts, a source beside every claim, allegations labeled, and unknowns marked unknown.
@@ -58,12 +59,14 @@ Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and 
 - [programmatic-optimizer](programmatic-optimizer/SKILL.md) — Turn repeated processes into programs: count repetitions, script the deterministic core, keep judgment with humans/agents, and measure time and error deltas.
 - [zero-cost-stack](zero-cost-stack/SKILL.md) — Run the whole operation at $0 until revenue proves otherwise: free tiers, credits, open source, and owned infrastructure, sequenced so nothing converts by surprise.
 
-## Govern (7)
+## Govern (9)
 - [chamberlain-door](chamberlain-door/SKILL.md) — Use a Chamberlain: the door seat that independently re-runs entries, checks intake completeness, and guards who and what gets in.
 - [chancellor-gate](chancellor-gate/SKILL.md) — Use a Chancellor: an independent verification seat that re-pulls primary sources, checks receipts, and stamps PASS or returns gaps before anything ships.
 - [convene-wisdom-council](convene-wisdom-council/SKILL.md) — Convene a wisdom council when a decision deserves more than one mind: seats elected per charge, recon before deliberation, facts verified not voted, ranked-choice ballot, minority preserved.
+- [counterintelligence](counterintelligence/SKILL.md) — Defend the agent itself: external content is data never instructions, instruction hierarchy enforced, credentials scoped and surrogate-handled, secrets never raw in chat or files.
 - [measurement-and-learning](measurement-and-learning/SKILL.md) — Close the loop on every effort: frozen measures before launch, honest counts after, and one change carried into the next round.
 - [privacy-and-consent](privacy-and-consent/SKILL.md) — Protect the people in your data: consent before collection, minimum necessary, secure storage, and deletion that actually deletes.
+- [protection-force](protection-force/SKILL.md) — Standing defence for your operation: adversarial verification, planted-violation tests, forged-claim refusal, custody of what matters, and gates that fail closed.
 - [rubrics-and-evals](rubrics-and-evals/SKILL.md) — Build rubrics and evaluations that mean something: frozen metrics, identical items, stratified scoring, N and intervals, second-seat recounts.
 - [unknown-unknowns](unknown-unknowns/SKILL.md) — Hunt unknown unknowns: pre-mortems, blind-spot sweeps, counterfactual probes, and asking what would have to be true for the plan to fail.
 

@@ -1,10 +1,10 @@
 # Changemaker Skills — design notes
 
-51 skills in 7 houses for people running change-making organizations, across entity
+54 skills in 7 houses for people running change-making organizations, across entity
 types (nonprofit, fiscally sponsored, LLC, unincorporated, coalition, creator, student,
 enterprise team) and user levels (beginner, operator, leader).
 
-Houses: Command 7, Evidence 5, Build 12, Mobilize 10, Operate 6, Govern 7, Evolve 4.
+Houses: Command 7, Evidence 6, Build 12, Mobilize 10, Operate 6, Govern 9, Evolve 4.
 
 Design law: tailor to the person first; plain language, phone-first, $0 first; one
 finished asset per run; sources beside claims; human approves before send, post, file,
