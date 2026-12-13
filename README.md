@@ -24,6 +24,14 @@ A curated, MIT-licensed collection of reusable instructions for AI-assisted work
 - [Residual History Input](skills/residual-history-input/SKILL.md): Keep a structured append-only log of errors, corrections, and outcomes, and feed the relevant slice back as context on later attempts.
 - [Dynamic Reference Selection](skills/dynamic-reference-selection/SKILL.md): Make per-step selection of which reference streams enter a worker's context deliberate, logged, budgeted, and judged by outcome improvement.
 
+- [Confidence Gated Correction](skills/confidence-gated-correction/SKILL.md): Gate an independent residual corrector on a producer's self-estimated confidence: below a calibrated threshold, a corrector that never rewrites returns located, quantified residuals that are applied additively and logged.
+- [Significant Shift Summaries](skills/significant-shift-summaries/SKILL.md): Compress long histories into short structured summaries only at significant shifts — named triggers such as threshold crossings, regime changes, and verdict flips — and make the summary store the history later steps read, with raw logs archived for verification.
+- [Storm Research](skills/storm-research/SKILL.md): Multi-perspective deep research adapting Stanford OVAL's STORM method (NAACL 2024): run five expert personas, map their contradictions, synthesize a sourced briefing, and peer-review it with confidence scores.
+- [Crucible](skills/crucible/SKILL.md): Prove a sourced deliverable before publishing: check every URL for liveness and real content, verify file-size and page-count claims against the cited files, ground dollar, date, and attribution figures against live sources, read back live state, and record every result in a gated verification ledger.
+- [Build Signal Engine](skills/build-signal-engine/SKILL.md): Build a personal signal engine from scratch - a system that reads every source someone cares about each day (changelogs and release notes, communities, feeds, videos, papers), makes a quick decision on every item, lets an LLM read only what survives, and delivers one short digest.
+- [City Map Strategy](skills/city-map-strategy/SKILL.md): Use for content strategy and planning a marketing campaign at the quarterly level: build a city map (Grand Central anchor, at most 3 quarterly destinations, signal lines, passengers, format stops, cadence timetable) that works backwards from goals instead of content-first.
+- [Eng Discipline](skills/eng-discipline/SKILL.md): Install the minimum rigorous engineering discipline for a sprint build: the tests that guard the contract, pull-request hygiene, issue-to-ship loops, and a five-line shipping policy, with everything else explicitly stripped.
+
 ## BACC Starter Library
 
 Six beginner skills for new agents, built for the BACC AI Power Class (December 6, 2026). Plain language, no jargon, every skill tryable on a phone. See the [library README](collections/bacc-starter/README.md).

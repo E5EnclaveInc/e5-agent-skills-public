@@ -2,6 +2,16 @@
 
 One line per change: the skill, the version, what changed, and why. Newest first.
 
+## 2026-12-13 — Export B (7 skills)
+
+- **confidence-gated-correction (new, v1.0.0).** Gate an independent residual corrector on a producer's self-estimated confidence: below a calibrated threshold, a corrector that never rewrites returns located, quantified residuals that are applied additively and logged.
+- **significant-shift-summaries (new, v1.0.0).** Compress long histories into short structured summaries only at significant shifts — named triggers such as threshold crossings, regime changes, and verdict flips — and make the summary store the history later steps read, with raw logs archived for verification.
+- **storm-research (new, v1.0.0).** Multi-perspective deep research adapting Stanford OVAL's STORM method (NAACL 2024): run five expert personas, map their contradictions, synthesize a sourced briefing, and peer-review it with confidence scores.
+- **crucible (new, v1.0.0).** Prove a sourced deliverable before publishing: check every URL for liveness and real content, verify file-size and page-count claims against the cited files, ground dollar, date, and attribution figures against live sources, read back live state, and record every result in a gated verification ledger.
+- **build-signal-engine (new, v1.0.0).** Build a personal signal engine from scratch - a system that reads every source someone cares about each day (changelogs and release notes, communities, feeds, videos, papers), makes a quick decision on every item, lets an LLM read only what survives, and delivers one short digest.
+- **city-map-strategy (new, v1.0.0).** Use for content strategy and planning a marketing campaign at the quarterly level: build a city map (Grand Central anchor, at most 3 quarterly destinations, signal lines, passengers, format stops, cadence timetable) that works backwards from goals instead of content-first.
+- **eng-discipline (new, v1.0.0).** Install the minimum rigorous engineering discipline for a sprint build: the tests that guard the contract, pull-request hygiene, issue-to-ship loops, and a five-line shipping policy, with everything else explicitly stripped.
+
 ## 2026-12-13 — Export A (6 skills)
 
 - **stratified-scoring (new, v1.0.0).** Report performance by difficulty or severity stratum, never only in aggregate, with per-stratum counts, scores, and pass lines.
