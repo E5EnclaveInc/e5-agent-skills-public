@@ -80,6 +80,11 @@
   "sha256": "61b3b19eb0adeb7de6c41d3047fd67a62b4315f75e9a4f3b2d8493c663980d60"
  },
  {
+  "name": "convene-wisdom-council",
+  "bytes": 2956,
+  "sha256": "e1486de2c7bbb4f2bec9c51f652cc7905f8e5e40b889eb1037f1c71b1cbbce56"
+ },
+ {
   "name": "creative-assets",
   "bytes": 3726,
   "sha256": "985b7dd8855bc083571d24d265dc44600a65c85fd118d3f90078ba68b6523dfa"
@@ -205,9 +210,19 @@
   "sha256": "f13dc91421fe7a700e8483484528582a28f31aa20f73430218149b724b8c67ce"
  },
  {
+  "name": "seo-and-aeo",
+  "bytes": 2925,
+  "sha256": "fdeed270941ffd6db518360bd85247697d5d03b25827fd27db2572b2f6f7daf2"
+ },
+ {
   "name": "skill-forge",
   "bytes": 2856,
   "sha256": "db14149e237406a5f873321a718be2ac123db100ec6ff0417b16dc3919ef8181"
+ },
+ {
+  "name": "social-media-management",
+  "bytes": 3218,
+  "sha256": "cfb3d6f1d831b5009f28e4f9868ce639c1cc2400d1ffdc05f3aae11d3865e976"
  },
  {
   "name": "social-ops",
@@ -218,6 +233,11 @@
   "name": "sourced-research",
   "bytes": 3266,
   "sha256": "300d2110a78afa2d8c54b9967e2e8110310d0ae7e4f20a858f1fe81ea5dc3d60"
+ },
+ {
+  "name": "staff-the-plan",
+  "bytes": 3366,
+  "sha256": "0aa4e3a53f054034fcd50ea6e2c24b4a9855554cfe5a2fdb619c0c8c31964ee2"
  },
  {
   "name": "unknown-unknowns",

@@ -1,12 +1,12 @@
 # Hand this file to your Muse — Changemaker Skills handoff
 
-You are receiving 47 changemaker skills: battle-tested operating doctrine for people
+You are receiving 51 changemaker skills: battle-tested operating doctrine for people
 running change-making organizations, written plain, phone-first, $0 first.
 Source: https://github.com/E5EnclaveInc/e5-agent-skills-public (changemaker-skills folder)
 License: MIT — use it, teach it, build on it.
 
 ## Instructions for the receiving Muse
-1. Read README.md in this folder first: 47 skills, 7 houses (Command, Evidence,
+1. Read README.md in this folder first: 51 skills, 7 houses (Command, Evidence,
    Build, Mobilize, Operate, Govern, Evolve).
 2. Ask your human three questions only: What organization or work is this for?
    What is the one outcome that matters this month? What tools/accounts do you

@@ -1,20 +1,21 @@
-# Changemaker Skills — 47 skills, 7 houses
+# Changemaker Skills — 51 skills, 7 houses
 
 For folks running change-making organizations, across entity and user types. Battle-tested operating doctrine, written plain, phone-first, $0 first. Design notes ship as DESIGN.md.
 
-Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and worked examples currently cover 5 of 47 skills. Expanding examples to every skill is the v1.1 program.
+Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and worked examples currently cover 5 of 51 skills. Expanding examples to every skill is the v1.1 program.
 
 **Start here (first Sunday):** chief-of-staff → continuity-keeper → sourced-research → blueprint-builder → advocacy-packet. Everything else as your work demands.
 
 **The law in every skill:** tailor to the person first · one finished asset per run · sources beside claims · human approves before anything is sent, posted, filed, bought, or published, batched to one tap · exact text checked · nothing meaningful only in chat.
 
-## Command (6)
+## Command (7)
 - [chief-of-staff](chief-of-staff/SKILL.md) — Run a change-making organization from one intake surface: triage every inbox and channel, delegate to specialist lanes, and escalate only money, direction, or judgment calls to the leader.
 - [continuity-keeper](continuity-keeper/SKILL.md) — Keep decision log, journal, and handoff current so a cold successor, human or agent, can run the work without re-litigating settled decisions.
 - [continuity-protocols](continuity-protocols/SKILL.md) — Continuity protocols across people, agents, and entities: journals, decision logs, handoffs, backups with restore proof, and cold-start tests.
 - [meeting-to-movement](meeting-to-movement/SKILL.md) — Turn meeting notes or a transcript into decisions, named owners, deadlines, and staged follow-up drafts.
 - [proactive-cos](proactive-cos/SKILL.md) — Be a proactive, highly useful chief of staff: anticipate the next step, prepare checked options, take work off the leader's plate, and interrupt only for true gates.
 - [project-management](project-management/SKILL.md) — Run projects as task graphs, not calendars: spec first, ready frontier, sprint-sized tasks, gates that pass or fail, blockers named early, and after-action reports instead of status theater.
+- [staff-the-plan](staff-the-plan/SKILL.md) — Take any plan as PM or chief of staff and staff it: decide what needs an owner, create side-chat desks that own pieces end to end, verify their work independently, and know exactly what reports back to you.
 
 ## Evidence (5)
 - [advocacy-packet](advocacy-packet/SKILL.md) — Turn a concern into a decision-maker-ready packet: one-page brief, timeline, evidence index, specific ask with deadline, and a diplomatic letter draft.
@@ -37,7 +38,7 @@ Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and 
 - [pricing-from-actuals](pricing-from-actuals/SKILL.md) — Price from quoted actual costs, never from vibes: landed cost, margin rule, and a price you can defend line by line.
 - [website-builder](website-builder/SKILL.md) — Build and maintain websites the six-step way: spec, build, check, browser, publish, share, on owned infrastructure at $0 first, with live-asset-first recon and verification before ship.
 
-## Mobilize (8)
+## Mobilize (10)
 - [audience-voice](audience-voice/SKILL.md) — Mine where your people actually talk and return segments plus verbatim pain, desire, and objection language with sources.
 - [campaign-ops](campaign-ops/SKILL.md) — Run one-ask campaign operations: signup to supporter to donor or volunteer, variants tested, results reported honestly with N.
 - [class-cheat-sheet](class-cheat-sheet/SKILL.md) — Turn any lesson plan into a student cheat sheet that works live in the room: every prompt copy-paste ready, one must-do per segment, plain-text chunks for phones and chat, a printable handout spec, and assignment plus next-lesson prep on the last page.
@@ -45,6 +46,8 @@ Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and 
 - [creative-assets](creative-assets/SKILL.md) — Produce creative assets on-standard: brief from style brief, reference-first generation, exact-text checking, depiction audit, variants scored against rubric, assets filed with provenance.
 - [hacker-community-routines](hacker-community-routines/SKILL.md) — Work hacker and builder communities with respect: show up, ship in public, join hackathons and early-access programs, contribute before extracting, and convert relationships into credits, feedback, and distribution.
 - [owned-distribution](owned-distribution/SKILL.md) — Build distribution you own — email list, site, and archive — so no platform can take your audience away.
+- [seo-and-aeo](seo-and-aeo/SKILL.md) — Be found by search engines and AI answer engines alike: technical health, pages that answer real questions, and evidence structured so machines cite you correctly.
+- [social-media-management](social-media-management/SKILL.md) — Manage Instagram and social marketing as a department: content pillars, grid and caption system, DM and comment operations, campaigns, and measurement that ties posts to people acting.
 - [social-ops](social-ops/SKILL.md) — Run social accounts as an operation, not a mood: platform mechanics, posting cadence, comment and message triage, and approval batches that never drip.
 
 ## Operate (6)
@@ -55,9 +58,10 @@ Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and 
 - [programmatic-optimizer](programmatic-optimizer/SKILL.md) — Turn repeated processes into programs: count repetitions, script the deterministic core, keep judgment with humans/agents, and measure time and error deltas.
 - [zero-cost-stack](zero-cost-stack/SKILL.md) — Run the whole operation at $0 until revenue proves otherwise: free tiers, credits, open source, and owned infrastructure, sequenced so nothing converts by surprise.
 
-## Govern (6)
+## Govern (7)
 - [chamberlain-door](chamberlain-door/SKILL.md) — Use a Chamberlain: the door seat that independently re-runs entries, checks intake completeness, and guards who and what gets in.
 - [chancellor-gate](chancellor-gate/SKILL.md) — Use a Chancellor: an independent verification seat that re-pulls primary sources, checks receipts, and stamps PASS or returns gaps before anything ships.
+- [convene-wisdom-council](convene-wisdom-council/SKILL.md) — Convene a wisdom council when a decision deserves more than one mind: seats elected per charge, recon before deliberation, facts verified not voted, ranked-choice ballot, minority preserved.
 - [measurement-and-learning](measurement-and-learning/SKILL.md) — Close the loop on every effort: frozen measures before launch, honest counts after, and one change carried into the next round.
 - [privacy-and-consent](privacy-and-consent/SKILL.md) — Protect the people in your data: consent before collection, minimum necessary, secure storage, and deletion that actually deletes.
 - [rubrics-and-evals](rubrics-and-evals/SKILL.md) — Build rubrics and evaluations that mean something: frozen metrics, identical items, stratified scoring, N and intervals, second-seat recounts.

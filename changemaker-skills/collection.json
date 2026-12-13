@@ -1,7 +1,7 @@
 {
  "name": "changemaker-skills",
  "version": "1.0.0",
- "count": 47,
+ "count": 51,
  "skills": [
   "advocacy-packet",
   "agent-advantages",
@@ -19,6 +19,7 @@
   "content-system",
   "continuity-keeper",
   "continuity-protocols",
+  "convene-wisdom-council",
   "creative-assets",
   "credit-cost-monitor",
   "credit-memory-optimizer",
@@ -44,9 +45,12 @@
   "recon-and-search",
   "reverse-engineer-anything",
   "rubrics-and-evals",
+  "seo-and-aeo",
   "skill-forge",
+  "social-media-management",
   "social-ops",
   "sourced-research",
+  "staff-the-plan",
   "unknown-unknowns",
   "website-builder",
   "zero-cost-stack"
