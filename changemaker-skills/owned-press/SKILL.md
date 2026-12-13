@@ -1,25 +1,34 @@
 ---
 name: owned-press
-description: "Own your press: a publication on infrastructure you control that no platform can deplatform, with a design gate that refuses off-brand sends."
+description: "Build distribution you own — sending engine, list, archive, and brand gate as code — so no platform can end your publication."
 license: MIT
 metadata:
   version: "1.0.0"
-  house: "Mobilize"
+  house: "Build"
   collection: "changemaker-skills"
 ---
 
-# Owned Press — Mobilize
+# The Owned Press — Build
 
-Own your press: a publication on infrastructure you control that no platform can deplatform, with a design gate that refuses off-brand sends.
+Own the press: the sending engine, the subscriber list, the archive, and the brand gate live on infrastructure you control.
+
+**The problem it kills:** rented reach — one policy change, one account action, and the publication ends.
 
 ## Tailor to the person first
-Read what you know about this person or organization before acting. Match their level, use their words, and ask one question only when it changes the answer. Plain language. Phone-first. $0 first.
+Read what you know about this person and their organization before acting. Match their level, use their words and their examples, and ask one question only when the answer would change what you produce. Plain language. Phone-first. $0 first: exhaust the free lane before naming any paid tool, and never suggest a paid option unasked.
 
 ## How to run it
-1. **Strike the landlord clean** — export subscribers and archive, verify the export opens, rebuild the send lane on owned ground.
-2. **Gate the brand** — every send checked against written design and voice rules; off-brand is refused by the system, not debated per issue.
-3. **Stage the calendar** — editions prepared ahead in batches, one approval surface, cadence kept on the worst week.
-4. **Measure ownership** — subscribers exportable, archive backed up, send lane rebuildable by a successor from the runbook.
+1. Inventory what you rent: platform, list, archive, sending reputation. Name what disappears if the account closes tomorrow.
+2. Stand up the owned lane on free infrastructure you already hold: a small worker/serverless function for sending, a database table for subscribers, static archive pages you generate.
+3. Put the brand gate in code: the sender refuses any edition missing required marks (masthead, seal, footer, unsubscribe). Quality stops depending on memory.
+4. Stage editions ahead: a calendar of dated drafts the daily lane finishes and sends on a standing rule, no per-send approval.
+5. Verify in public: archive URL returns 200, edition renders as designed, counts printed. A send you cannot dereference did not happen.
+
+## How it breaks
+Silent dependency decay: a source or sender dies and nobody notices because nothing errors. Print counts daily; liveness is a measured signal, not absence of error.
+
+## First action
+Export your list today and store the export somewhere you own. That one file is the difference between an audience and a hostage.
 
 ## Standing rules
 - One finished asset per run; sources beside claims; verified / reported / opinion / unknown labeled.

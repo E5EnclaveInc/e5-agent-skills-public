@@ -131,8 +131,8 @@
  },
  {
   "name": "house-law-vs-platform-law",
-  "bytes": 2587,
-  "sha256": "075244efa5cbebc1295e29a44f15646510f2ece459686ba777b4c6b8cbd6dbbb"
+  "bytes": 2962,
+  "sha256": "5b2476a87fbe43438c7f9a98189f4d52301dda5d22346b7e5a7310d4641e4332"
  },
  {
   "name": "innovation-evolution",
@@ -161,8 +161,8 @@
  },
  {
   "name": "no-check-no-post",
-  "bytes": 2636,
-  "sha256": "19e7618f03b2ce3211f63c376116bc01a70be878c0e4c4d49ab0994d71cbfd36"
+  "bytes": 3152,
+  "sha256": "51c2ed84b257715453f13a946bdeaaaebbfc5ceea3c9584ada32798d189ebc25"
  },
  {
   "name": "offer-and-revenue",
@@ -191,8 +191,8 @@
  },
  {
   "name": "owned-press",
-  "bytes": 2627,
-  "sha256": "7147dbb1152e122f40ed3cd62f7e3207eb12dc3bfc023b1d29f9489f7792f64f"
+  "bytes": 3382,
+  "sha256": "8945eb88755113f25490ab6c573021c53c87ee48f1bdf54484cb693edd480bf4"
  },
  {
   "name": "pricing-from-actuals",
@@ -246,8 +246,8 @@
  },
  {
   "name": "signal-engine",
-  "bytes": 2577,
-  "sha256": "4f4a1ea1a84f82fbfc561cfd9926f76f699272240f8393b2125eefe09bfba069"
+  "bytes": 3287,
+  "sha256": "cf52900b1d28767dd897ef126cf250050c0e8ab8b916b2d0d68ba712c9594254"
  },
  {
   "name": "skill-forge",
@@ -276,8 +276,8 @@
  },
  {
   "name": "the-seal",
-  "bytes": 2606,
-  "sha256": "50fb9ccb1e6caf4fed326fbd0934da8723503071895d8bc1fa11bcffdd8fd28d"
+  "bytes": 3060,
+  "sha256": "97e1264f56455275c07ea09b923c505b873569e16c3d7a5772209a6d6b354dc0"
  },
  {
   "name": "unknown-unknowns",

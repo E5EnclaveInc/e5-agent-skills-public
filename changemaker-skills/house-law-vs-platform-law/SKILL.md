@@ -1,6 +1,6 @@
 ---
 name: house-law-vs-platform-law
-description: "Re-derive inherited limits against primary sources: half the walls you obey are house law you built yourself, not platform law anyone imposed."
+description: "Re-derive inherited limits against primary sources on a cadence; label every number measured, design, or not measured."
 license: MIT
 metadata:
   version: "1.0.0"
@@ -8,18 +8,27 @@ metadata:
   collection: "changemaker-skills"
 ---
 
-# House Law Vs Platform Law — Operate
+# House Law vs Platform Law — Operate
 
-Re-derive inherited limits against primary sources: half the walls you obey are house law you built yourself, not platform law anyone imposed.
+Half the walls rationing your work were built by your own house and mistaken for the platform's ceiling. Re-derive every inherited limit against the primary source.
+
+**The problem it kills:** rationing yourself inside a cage nobody built.
 
 ## Tailor to the person first
-Read what you know about this person or organization before acting. Match their level, use their words, and ask one question only when it changes the answer. Plain language. Phone-first. $0 first.
+Read what you know about this person and their stack before acting. Match their level and their words. Plain language. Phone-first. $0 first: measuring is free.
 
 ## How to run it
-1. **List the walls** — every limit, cap, and 'the system won't allow it' your operation obeys, with who told you and when.
-2. **Measure the real ceiling** — primary source or direct test: documented limit, measured limit, and your self-imposed limit, three numbers side by side.
-3. **Amend or keep, in writing** — house law kept deliberately is fine; house law obeyed by accident gets struck or re-ratified with a reason.
-4. **Re-derive on change** — platforms move; limits re-measured on a cadence, stale limits labeled stale.
+1. List every limit your work obeys: size caps, quotas, rate limits, "the system won't allow it." Note who told you each one.
+2. For each, pull the primary source: provider docs, account subscriptions, usage endpoints. Measure actuals, do not quote memory.
+3. Label every number on its face: MEASURED (source + time), DESIGN (a target), NOT MEASURED. Quote the N.
+4. Where house law is stricter than platform law, decide on purpose: keep it as policy with a reason, or amend it and bank the headroom.
+5. Repeat on a cadence. Limits drift; subscriptions expire; allowances change. A number without an as-of date is stale.
+
+## How it breaks
+A limit nobody re-derives becomes a fact nobody questions, and builds get rationed for weeks against an imaginary ceiling.
+
+## First action
+Take the one limit that most constrains you this week and measure it against the provider today.
 
 ## Standing rules
 - One finished asset per run; sources beside claims; verified / reported / opinion / unknown labeled.

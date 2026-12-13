@@ -1,25 +1,34 @@
 ---
 name: the-seal
-description: "Identity as a relied-upon mark: a name traced by a stated method into a seal that never changes, while dressings rotate around it — branding people can verify."
+description: "Derive your mark from your name by a stated, recomputable method; judge it against the method's rules. A logo is looked at, a seal is relied on."
 license: MIT
 metadata:
   version: "1.0.0"
-  house: "Mobilize"
+  house: "Build"
   collection: "changemaker-skills"
 ---
 
-# The Seal — Mobilize
+# The Seal — Build
 
-Identity as a relied-upon mark: a name traced by a stated method into a seal that never changes, while dressings rotate around it — branding people can verify.
+Identity with provenance: a mark derived from your name by a method anyone can recompute, judged against that method's rules, worn consistently everywhere you publish.
+
+**The problem it kills:** interchangeable generated branding that anyone could have made and no one can verify.
 
 ## Tailor to the person first
-Read what you know about this person or organization before acting. Match their level, use their words, and ask one question only when it changes the answer. Plain language. Phone-first. $0 first.
+Read what you know about this person, their name, and their mission before acting. Match their level and their words. Plain language. Phone-first. $0 first.
 
 ## How to run it
-1. **Trace by a stated method** — the mark derived from the name or mission by rules anyone can re-run; method written, not vibes.
-2. **Judge against the rules** — independent eye scores the drawing against its own stated rules before it ships.
-3. **Fix the trace, rotate dressings** — seal itself immutable; frames, colors, and contexts rotate on a cadence so freshness never costs recognition.
-4. **Stamp with discipline** — seal appears where trust is claimed — archive, issues, credentials — never as decoration.
+1. State the method before drawing: for example, strike repeated letters from the name, set the survivors on a circle, trace them in name order, mark the start, tick the end.
+2. Draw the master trace exactly by the method. The trace never changes after this.
+3. Judge it against the method's own rules with an independent seat; corrections land before first use (first frame complete, aspect true, adaptations owned on the record).
+4. Dress it, do not redraw it: wax, circuit, cartouche, constellation — dressings rotate by issue or season while the trace holds.
+5. Set it where reliance happens: masthead, footer, documents, the gate that refuses to send without it.
+
+## How it breaks
+Dressing before judging: seven beautiful variants of a trace that breaks its own rules. Judge the drawing first, then build around it.
+
+## First action
+Write your name, strike the repeated letters, and see what shape your name already is.
 
 ## Standing rules
 - One finished asset per run; sources beside claims; verified / reported / opinion / unknown labeled.

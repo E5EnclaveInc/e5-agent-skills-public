@@ -1,25 +1,36 @@
 ---
 name: signal-engine
-description: "A daily signal engine: everything in your field read by machines, triaged to the one action that matters, verbatim links or the item is cut."
+description: "A daily frontier read: fetch everything, filter by code, decide by cheap model, read only survivors, triage to one action."
 license: MIT
 metadata:
   version: "1.0.0"
-  house: "Evidence"
+  house: "Operate"
   collection: "changemaker-skills"
 ---
 
-# Signal Engine — Evidence
+# The Signal Engine — Operate
 
-A daily signal engine: everything in your field read by machines, triaged to the one action that matters, verbatim links or the item is cut.
+Your field moves faster than your reading time. Build the machine that reads everything and hands you the few things that matter, every morning.
+
+**The problem it kills:** doomscrolling dressed as research, and silent decay in every source you trusted.
 
 ## Tailor to the person first
-Read what you know about this person or organization before acting. Match their level, use their words, and ask one question only when it changes the answer. Plain language. Phone-first. $0 first.
+Read what you know about this person, their field, and their lanes before acting. Match their level and their words. Plain language. Phone-first. $0 first: free feeds and a cheap decision model before any paid tool.
 
 ## How to run it
-1. **Name the sources** — changelogs, communities, feeds, papers where your field actually moves; source list reviewed monthly.
-2. **Filter cheap, read deep** — code and small models decide relevance; the big model reads only survivors; counts printed daily.
-3. **Verbatim or cut** — every item carries its source link exactly; no link, no item, no exceptions for good stories.
-4. **One action out** — digest ends with the single next action and owner; a dead source is flagged by its silence, not discovered by accident.
+1. Write the profile: two or three lanes (what is new, what changed in your tools, what is hitting your people). No lane is the whole digest.
+2. Fetch on a schedule from every source: feeds, releases, newsletters, journals. Store everything with its real URL.
+3. Code filters first: drop duplicates, off-topic, and noise by rule, before any model sees an item.
+4. Cheap model decides keep / drop / unsure per survivor, with a lane tag. Failures route to unsure, never to silent loss.
+5. Reading pass: group related items into one entry, cap the digest (ten entries), one or two sentences each, rumor labeled rumor.
+6. Link rule, hard: every link copied verbatim from the stored record. No stored URL, no entry. Placeholder links fail the run.
+7. Print the counts: items in per source, filter drops, decisions, cost. A source at zero for ten days is a finding, not a footnote.
+
+## How it breaks
+A source dies quietly and the digest still ships, thinner. The daily counts are the liveness instrument; read them.
+
+## First action
+List your ten sources and write your three lanes in one page. That page governs everything after.
 
 ## Standing rules
 - One finished asset per run; sources beside claims; verified / reported / opinion / unknown labeled.

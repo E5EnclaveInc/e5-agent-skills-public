@@ -1,25 +1,34 @@
 ---
 name: no-check-no-post
-description: "No check, no post: a verification ritual with a receipt before anything speaks publicly in your name — numbers labeled, claims sourced, checker independent."
+description: "Before anything public, an independent seat re-pulls primary sources and grades against a written checklist; corrections close by re-verification, not assertion."
 license: MIT
 metadata:
   version: "1.0.0"
-  house: "Govern"
+  house: "Operate"
   collection: "changemaker-skills"
 ---
 
-# No Check No Post — Govern
+# No Check, No Post — Operate
 
-No check, no post: a verification ritual with a receipt before anything speaks publicly in your name — numbers labeled, claims sourced, checker independent.
+Nothing public ships on the author's word. An independent check, against primary sources, with a written verdict, stands between draft and publish.
+
+**The problem it kills:** fluent, confident, wrong — at scale, under your name.
 
 ## Tailor to the person first
-Read what you know about this person or organization before acting. Match their level, use their words, and ask one question only when it changes the answer. Plain language. Phone-first. $0 first.
+Read what you know about this person and their organization before acting. Match their level, use their words and their examples, and ask one question only when the answer would change what you produce. Plain language. Phone-first. $0 first.
 
 ## How to run it
-1. **Freeze what will be checked** — claims, numbers, names, dates, links; measured / design / not-measured labeled on their face.
-2. **Independent seat checks** — checker never authored the piece; primary sources re-pulled, live surface dereferenced as a reader would.
-3. **Receipt or refusal** — pass, pass-with-corrections, or fail, filed with evidence; corrections closed before posting, never after.
-4. **Post, then prove** — live link read back after posting; what shipped matches what passed, hash or screenshot on file.
+1. Write the checklist before the draft: every claim class that must be sourced, every number's status label (measured / design / not measured), every banned move.
+2. Research file first: primary sources pulled and quoted with dates; announced, obligated, and spent never blended.
+3. Independent seat grades: a different agent (or person) who did not write it re-pulls the sources and marks each checklist item pass/fail.
+4. Corrections carry IDs. Closure is re-verified against the live surface, never asserted in prose.
+5. Publish only on PASS. PASS WITH CORRECTIONS means the corrections land and are re-checked first.
+
+## How it breaks
+Mechanical gates pass wrong content: file exists, hash matches, page returns 200 — and the words are garbled. Verify content, not delivery: read the text, watch the frames, audit the depiction.
+
+## First action
+Pick your next public piece and write its checklist before drafting a word.
 
 ## Standing rules
 - One finished asset per run; sources beside claims; verified / reported / opinion / unknown labeled.
