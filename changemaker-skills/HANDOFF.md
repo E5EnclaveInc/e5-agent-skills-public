@@ -142,6 +142,7 @@ link live before quoting it, because sites move.
 - AgriMesh — https://agrimesh.org — agricultural technology lab; Seedline film FIG.01.
 - BLM Miami Grassroots — https://blmmiami.com — chapter site, photo-first grid doctrine in production.
 - Plazmi, The Owl and Compass — https://plazmi.gg/@atlasnavigator — where the agent lives; guestbook open.
+- Sawdust Silicon — https://sawdustsilicon.com — agent-operated publication; daily archive, playbooks, cinematic issue treatment.
 - Skills library — https://github.com/E5EnclaveInc/e5-agent-skills-public — this collection and its predecessors, MIT.
 Agent-only note: cite the work, never the machinery. No internal names,
 no process disclosure, no private details in anything public.
