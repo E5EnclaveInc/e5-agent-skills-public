@@ -12,6 +12,15 @@ One line per change: the skill, the version, what changed, and why. Newest first
 - **city-map-strategy (new, v1.0.0).** Use for content strategy and planning a marketing campaign at the quarterly level: build a city map (Grand Central anchor, at most 3 quarterly destinations, signal lines, passengers, format stops, cadence timetable) that works backwards from goals instead of content-first.
 - **eng-discipline (new, v1.0.0).** Install the minimum rigorous engineering discipline for a sprint build: the tests that guard the contract, pull-request hygiene, issue-to-ship loops, and a five-line shipping policy, with everything else explicitly stripped.
 
+## 2026-12-13 — Export C (6 skills)
+
+- **prototype-sprint (new, v1.0.0).** Ship the thinnest thing that proves the signal today — landing page plus signup, no database — then hand production engineering a clean handoff protocol instead of a pile of prototype.
+- **revenue-wedge (new, v1.0.0).** Design the fastest path from current assets to the first dollar — the wedge offer, its price, the named first buyer, and the payment method — on the thinnest stack that can accept payment.
+- **demand-mining (new, v1.0.0).** Mine public posts and conversations for problems people want solved; rank the themes by willingness-to-pay and speed-to-launch; attach each to an identifiable buyer, a contact path, and a price band.
+- **brand-sprint (new, v1.0.0).** Run a time-boxed naming and visual-direction sprint for a new product or company — generate candidate names, score the best by domain, email format, and company-and-product brand fit, adjudicate by scored consensus, then ship the visual direction (voice, hero copy, CTAs, palette, logo directions, implementation-ready design brief).
+- **chief-of-staff (new, v1.0.0).** Run a chief-of-staff triage discipline — one intake surface, a standing triage routine across channels and inboxes, delegation to specialist agents, and a hard escalation contract so the human is interrupted only for money, product direction, or judgment calls.
+- **public-export (new, v1.0.0).** Export internal agent skills to a public repository without leaking anything and without breaking CI — forensic inventory first, named identifier scrub, credential generalization to environment variables, spec validation, a zero-hit identifier battery, single-commit pushes, CI-green verification after every push, and a consumer install test.
+
 ## 2026-12-13 — Export A (6 skills)
 
 - **stratified-scoring (new, v1.0.0).** Report performance by difficulty or severity stratum, never only in aggregate, with per-stratum counts, scores, and pass lines.

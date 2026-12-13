@@ -32,6 +32,13 @@ A curated, MIT-licensed collection of reusable instructions for AI-assisted work
 - [City Map Strategy](skills/city-map-strategy/SKILL.md): Use for content strategy and planning a marketing campaign at the quarterly level: build a city map (Grand Central anchor, at most 3 quarterly destinations, signal lines, passengers, format stops, cadence timetable) that works backwards from goals instead of content-first.
 - [Eng Discipline](skills/eng-discipline/SKILL.md): Install the minimum rigorous engineering discipline for a sprint build: the tests that guard the contract, pull-request hygiene, issue-to-ship loops, and a five-line shipping policy, with everything else explicitly stripped.
 
+- [Prototype Sprint](skills/prototype-sprint/SKILL.md): Ship the thinnest thing that proves the signal today — landing page plus signup, no database — then hand production engineering a clean handoff protocol instead of a pile of prototype.
+- [Revenue Wedge](skills/revenue-wedge/SKILL.md): Design the fastest path from current assets to the first dollar — the wedge offer, its price, the named first buyer, and the payment method — on the thinnest stack that can accept payment.
+- [Demand Mining](skills/demand-mining/SKILL.md): Mine public posts and conversations for problems people want solved; rank the themes by willingness-to-pay and speed-to-launch; attach each to an identifiable buyer, a contact path, and a price band.
+- [Brand Sprint](skills/brand-sprint/SKILL.md): Run a time-boxed naming and visual-direction sprint for a new product or company — generate candidate names, score the best by domain, email format, and company-and-product brand fit, adjudicate by scored consensus, then ship the visual direction (voice, hero copy, CTAs, palette, logo directions, implementation-ready design brief).
+- [Chief Of Staff](skills/chief-of-staff/SKILL.md): Run a chief-of-staff triage discipline — one intake surface, a standing triage routine across channels and inboxes, delegation to specialist agents, and a hard escalation contract so the human is interrupted only for money, product direction, or judgment calls.
+- [Public Export](skills/public-export/SKILL.md): Export internal agent skills to a public repository without leaking anything and without breaking CI — forensic inventory first, named identifier scrub, credential generalization to environment variables, spec validation, a zero-hit identifier battery, single-commit pushes, CI-green verification after every push, and a consumer install test.
+
 ## BACC Starter Library
 
 Six beginner skills for new agents, built for the BACC AI Power Class (December 6, 2026). Plain language, no jargon, every skill tryable on a phone. See the [library README](collections/bacc-starter/README.md).
