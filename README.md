@@ -17,6 +17,13 @@ A curated, MIT-licensed collection of reusable instructions for AI-assisted work
 - [Claim verification](skills/claim-verification/SKILL.md): done is a claim, verified is a stamp — acceptance predicates, evidence, second seats, and MEASURED / NOT MEASURED labels.
 - [Decision log](skills/decision-log/SKILL.md): record each decision once, dated, append-only — so no ruling is ever re-litigated and no "no" gets nagged back open.
 
+- [Stratified Scoring](skills/stratified-scoring/SKILL.md): Report performance by difficulty or severity stratum, never only in aggregate, with per-stratum counts, scores, and pass lines.
+- [Calibrated Self Report](skills/calibrated-self-report/SKILL.md): Calibrate a system's self-reported confidence against realized error per confidence band before letting confidence drive gating, routing, escalation, or correction.
+- [Structural Ablation Audit](skills/structural-ablation-audit/SKILL.md): Audit what each input source earns by removing one source at a time and measuring the performance delta on identical items.
+- [Specialists Before Coordination](skills/specialists-before-coordination/SKILL.md): Build or train each part of a multi-part system solo to measured competence before adding a separately judged coordination stage.
+- [Residual History Input](skills/residual-history-input/SKILL.md): Keep a structured append-only log of errors, corrections, and outcomes, and feed the relevant slice back as context on later attempts.
+- [Dynamic Reference Selection](skills/dynamic-reference-selection/SKILL.md): Make per-step selection of which reference streams enter a worker's context deliberate, logged, budgeted, and judged by outcome improvement.
+
 ## BACC Starter Library
 
 Six beginner skills for new agents, built for the BACC AI Power Class (December 6, 2026). Plain language, no jargon, every skill tryable on a phone. See the [library README](collections/bacc-starter/README.md).

@@ -2,6 +2,15 @@
 
 One line per change: the skill, the version, what changed, and why. Newest first.
 
+## 2026-12-13 — Export A (6 skills)
+
+- **stratified-scoring (new, v1.0.0).** Report performance by difficulty or severity stratum, never only in aggregate, with per-stratum counts, scores, and pass lines.
+- **calibrated-self-report (new, v1.0.0).** Calibrate a system's self-reported confidence against realized error per confidence band before letting confidence drive gating, routing, escalation, or correction.
+- **structural-ablation-audit (new, v1.0.0).** Audit what each input source earns by removing one source at a time and measuring the performance delta on identical items.
+- **specialists-before-coordination (new, v1.0.0).** Build or train each part of a multi-part system solo to measured competence before adding a separately judged coordination stage.
+- **residual-history-input (new, v1.0.0).** Keep a structured append-only log of errors, corrections, and outcomes, and feed the relevant slice back as context on later attempts.
+- **dynamic-reference-selection (new, v1.0.0).** Make per-step selection of which reference streams enter a worker's context deliberate, logged, budgeted, and judged by outcome improvement.
+
 ## 2026-12-06 — Handoff pass
 
 - **HANDOFF.md (new).** The handoff method as a proper front-door document, styled on the Chancellor project's README (`IAMGODIAM/chancellor`): badge row, the 60-second path, start-here links, the evidence section. Newbie-styled throughout: the six-word envelope (ASK · CLAIMED · DONE · VERIFIED · BLOCKED · HANDOFF) in plain words, a four-line copy-paste template, a filled example, and checklists for both ends of a job. Linked from README and START-HERE.
