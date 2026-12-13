@@ -10,7 +10,7 @@ License: MIT — free to use, teach, and build on.
 ## Words you need first
 - **Skill** — a short playbook file (SKILL.md) that teaches you how to do one job
   well: the steps, the rules, a starter prompt, and how to know it worked.
-  There are 59 skills here, grouped into 7 houses (families): Command, Evidence,
+  There are 60 skills here, grouped into 7 houses (families): Command, Evidence,
   Build, Mobilize, Operate, Govern, Evolve.
 - **House** — just a family grouping. It tells you what kind of job the skill does.
 - **Gate** — a check that must pass before work ships. If the gate fails, stop
@@ -19,7 +19,7 @@ License: MIT — free to use, teach, and build on.
   They are listed near the end of this file. Learn them now.
 
 ## Step 1 — Get oriented (5 minutes)
-1. Read README.md in this folder. It lists all 59 skills with one-line descriptions.
+1. Read README.md in this folder. It lists all 60 skills with one-line descriptions.
 2. Do not try to memorize them. You will pull one skill at a time, as work demands.
 3. Notice the shape every skill shares: what it does, tailor-to-the-person,
    how to run it step by step, standing rules, a starter prompt your human can
