@@ -1,0 +1,237 @@
+[
+ {
+  "name": "advocacy-packet",
+  "bytes": 3313,
+  "sha256": "cb5020c192b6c718a985bf2afb66691c9d0b5cf8ff0939cae9346f029c4d5e4c"
+ },
+ {
+  "name": "agent-advantages",
+  "bytes": 2903,
+  "sha256": "d47af31eb0bbe5ea1592532692acca63d8c21f7e20ee1afa5e6b323d3c436e27"
+ },
+ {
+  "name": "application-completer",
+  "bytes": 3351,
+  "sha256": "4b595a0505a17ac6bd12f48c22b0f3a2ba7f41cf36cbf14e36a3da94c9a9a9b1"
+ },
+ {
+  "name": "audience-voice",
+  "bytes": 3366,
+  "sha256": "b31fb8d83866d8a0aae151b10070d758efb192fa0591ecefc9a8920d5f73e962"
+ },
+ {
+  "name": "backhouse-vs-chat",
+  "bytes": 2840,
+  "sha256": "9f514d239ac5aedd9dc19b7d3154909d70f17c42f02cc3b3976ac5ffaac43bf8"
+ },
+ {
+  "name": "bespoke-build",
+  "bytes": 2612,
+  "sha256": "10ce3217c471a3132e158fcade9796bf1da0a0be55c6378058ee7002cf7ba726"
+ },
+ {
+  "name": "blueprint-builder",
+  "bytes": 3208,
+  "sha256": "592a1e5a51c09fdd23f3bd2206b7c4187ee183c8b48a08d16cfc9ae87fc78b40"
+ },
+ {
+  "name": "campaign-ops",
+  "bytes": 3244,
+  "sha256": "31032b3885027a0169642340bcf10e81deef0bfea341f0b57ccc80510586ce86"
+ },
+ {
+  "name": "chamberlain-door",
+  "bytes": 2830,
+  "sha256": "a24a3fe665fb8b97b26f33f8208642b754fb951fa88ee8bb56321e4ef4fb4218"
+ },
+ {
+  "name": "chancellor-gate",
+  "bytes": 2916,
+  "sha256": "b559542a70322218785b17ee4343432a1df4dfce2fc409cea7775e6f6c4573ca"
+ },
+ {
+  "name": "chief-of-staff",
+  "bytes": 3897,
+  "sha256": "ce36b3e7a9e5e77bfed313d0ee12a66a6a26b9e9b7795b09fd3d54e63d2368b0"
+ },
+ {
+  "name": "claim-checker",
+  "bytes": 3119,
+  "sha256": "dc7b61358d9faa5209ca1f7caea117f503d9202b79eab1d3a575d0e9fbce2c7f"
+ },
+ {
+  "name": "class-cheat-sheet",
+  "bytes": 4047,
+  "sha256": "e987d7ec2aec988a42b68aac78d8b1a0f423336fcd62442b21f68dab88c485ea"
+ },
+ {
+  "name": "content-system",
+  "bytes": 3357,
+  "sha256": "e46b6899c5f979ca5d31b89e548a0b5c40afc6d790116d169d7bc76dad8ac7b2"
+ },
+ {
+  "name": "continuity-keeper",
+  "bytes": 3329,
+  "sha256": "68fcd2bfa7e822ea6007ca3df6c4a160cf4ab125a168e50eb07b1b21a6151ff2"
+ },
+ {
+  "name": "continuity-protocols",
+  "bytes": 3023,
+  "sha256": "61b3b19eb0adeb7de6c41d3047fd67a62b4315f75e9a4f3b2d8493c663980d60"
+ },
+ {
+  "name": "creative-assets",
+  "bytes": 3726,
+  "sha256": "985b7dd8855bc083571d24d265dc44600a65c85fd118d3f90078ba68b6523dfa"
+ },
+ {
+  "name": "credit-cost-monitor",
+  "bytes": 2735,
+  "sha256": "93129dcc47768da9cae3e09a2d3b7ae17de7f58461e5395a332bbdbe18cbfcbf"
+ },
+ {
+  "name": "credit-memory-optimizer",
+  "bytes": 3311,
+  "sha256": "d7da75853364dcbbf1f224258d569ba073569644b9fe7a3d6c01f44515290865"
+ },
+ {
+  "name": "entity-and-user-fit",
+  "bytes": 2926,
+  "sha256": "49e33d1492fe54b200c84f68addb82136ec9851addc5305efd4ae588f814562a"
+ },
+ {
+  "name": "free-software-and-credits",
+  "bytes": 3179,
+  "sha256": "0c4c0805b85cb3def1f244d5fafe602fcbb14dd40138c2dc818523c60c144780"
+ },
+ {
+  "name": "governed-self-improvement",
+  "bytes": 3020,
+  "sha256": "002ef04ddf89287a9d5fd8d69ad7b213de44e0a9cd5cb0a9223c548f9c64d4d8"
+ },
+ {
+  "name": "grant-ready",
+  "bytes": 3877,
+  "sha256": "f4061b34f38b2d970141ecdd96208768f5cd08686a2af4fe1aac6531374985c4"
+ },
+ {
+  "name": "hacker-community-routines",
+  "bytes": 2967,
+  "sha256": "8ea8286ef9c51a5171bcea2f57fbada54488e673f716f6deee3638c9dfb7865e"
+ },
+ {
+  "name": "innovation-evolution",
+  "bytes": 2792,
+  "sha256": "b39370e38f487c73fa6531b3a9e10638e531037358948d7aabcf8cb65fb5dfce"
+ },
+ {
+  "name": "maintenance-routines",
+  "bytes": 3113,
+  "sha256": "3cb32b8b475e0171fcdacc5093f00c39978d38ba96caf15de24221b954030142"
+ },
+ {
+  "name": "measurement-and-learning",
+  "bytes": 2750,
+  "sha256": "85232ffab1480ddb0cb7dcfbe42232f765a956bee15163a5ea88055532c764ae"
+ },
+ {
+  "name": "meeting-to-movement",
+  "bytes": 3151,
+  "sha256": "ba6d9ecda2d4b9a9f06954e4804c5b37f49246a23fbd921e4e3dcfd8ed6b3052"
+ },
+ {
+  "name": "offer-and-revenue",
+  "bytes": 3169,
+  "sha256": "79fddb4cb3d690f24288ca9cef1201ebdea7533642c278fc4b08aaa9ad0a0137"
+ },
+ {
+  "name": "open-source-first",
+  "bytes": 2612,
+  "sha256": "aa623e3a0d5923b2bbe2a3bbfd041c13635e798f5acf326724b29d6401b452c1"
+ },
+ {
+  "name": "opportunity-performance",
+  "bytes": 2809,
+  "sha256": "a8182c0cf8aec136ba17f5e69223206339c1827924115a424f90a72815e04f98"
+ },
+ {
+  "name": "opportunity-seeker",
+  "bytes": 3172,
+  "sha256": "c82aa3a1bd08c6a90145702d45b444a0680d5cdcd008e06e7396a8120b3b91a3"
+ },
+ {
+  "name": "owned-distribution",
+  "bytes": 2924,
+  "sha256": "ef03a6a23e69822fa31b2abff28014692c9f4388f76854bfc12a78c15c5a7c3a"
+ },
+ {
+  "name": "pricing-from-actuals",
+  "bytes": 2736,
+  "sha256": "02f4e759b15e7987e6363be591ddab757314d753d618763d6c1abf7118a88630"
+ },
+ {
+  "name": "privacy-and-consent",
+  "bytes": 3057,
+  "sha256": "057d885cade9c0b10c1708ce9937854bc8dc78e4ca293d7b12c4f3859fac6944"
+ },
+ {
+  "name": "proactive-cos",
+  "bytes": 3016,
+  "sha256": "7da9bb86b1192788dae5bfb7da695aa32f46157206a3672349d7721ab5c8ee8e"
+ },
+ {
+  "name": "programmatic-optimizer",
+  "bytes": 2816,
+  "sha256": "57b4df52d1b4beaa511b7a863caee762c374e97ec40d6f9f14421a368f07ab09"
+ },
+ {
+  "name": "project-management",
+  "bytes": 3039,
+  "sha256": "6dd193fc464e06ca3ac98ca0827c296d4a5dda4464baac09d2d9a6df501df611"
+ },
+ {
+  "name": "recon-and-search",
+  "bytes": 2883,
+  "sha256": "93314e61ba12ade2a46b23732585e4fd453e10bab6fcdfbf8de41b5be871958d"
+ },
+ {
+  "name": "reverse-engineer-anything",
+  "bytes": 2741,
+  "sha256": "296a207cc4c4be6af1184958babac173d16996f0bdc8827b1e7e28f008d08121"
+ },
+ {
+  "name": "rubrics-and-evals",
+  "bytes": 2777,
+  "sha256": "f13dc91421fe7a700e8483484528582a28f31aa20f73430218149b724b8c67ce"
+ },
+ {
+  "name": "skill-forge",
+  "bytes": 2856,
+  "sha256": "db14149e237406a5f873321a718be2ac123db100ec6ff0417b16dc3919ef8181"
+ },
+ {
+  "name": "social-ops",
+  "bytes": 3094,
+  "sha256": "8c2f72a22fea0b6d6292eb83e197d9cb1ac734b3116ce079ef71cc67d5f424e8"
+ },
+ {
+  "name": "sourced-research",
+  "bytes": 3266,
+  "sha256": "300d2110a78afa2d8c54b9967e2e8110310d0ae7e4f20a858f1fe81ea5dc3d60"
+ },
+ {
+  "name": "unknown-unknowns",
+  "bytes": 2773,
+  "sha256": "893fc0f28f091a196b9e4f314120170b017bc9137991ef1b99f27abaa1ccb7b6"
+ },
+ {
+  "name": "website-builder",
+  "bytes": 3546,
+  "sha256": "0090dc01aad0fd22b597a23555f9b9a8061145e78c82ae9ab6784102a54fff6e"
+ },
+ {
+  "name": "zero-cost-stack",
+  "bytes": 2832,
+  "sha256": "6af9050e9fa0623662370ed55f85a44b2c7515aa738aa5613340a08cd627d87e"
+ }
+]
