@@ -1,8 +1,8 @@
-# Changemaker Skills — 60 skills, 7 houses
+# Changemaker Skills — 61 skills, 7 houses
 
 For folks running change-making organizations, across entity and user types. Battle-tested operating doctrine, written plain, phone-first, $0 first. Design notes ship as DESIGN.md.
 
-Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and worked examples currently cover 5 of 60 skills. Expanding examples to every skill is the v1.1 program.
+Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and worked examples currently cover 5 of 61 skills. Expanding examples to every skill is the v1.1 program.
 
 **Start here (first Sunday):** chief-of-staff → continuity-keeper → sourced-research → blueprint-builder → advocacy-packet. Everything else as your work demands.
 
@@ -41,10 +41,11 @@ Version 1.0.0 is a teaching set: each skill is a complete starter playbook, and 
 - [the-seal](the-seal/SKILL.md) — Derive your mark from your name by a stated, recomputable method; judge it against the method's rules. A logo is looked at, a seal is relied on.
 - [website-builder](website-builder/SKILL.md) — Build and maintain websites the six-step way: spec, build, check, browser, publish, share, on owned infrastructure at $0 first, with live-asset-first recon and verification before ship.
 
-## Mobilize (11)
+## Mobilize (12)
 - [audience-voice](audience-voice/SKILL.md) — Mine where your people actually talk and return segments plus verbatim pain, desire, and objection language with sources.
 - [campaign-ops](campaign-ops/SKILL.md) — Run one-ask campaign operations: signup to supporter to donor or volunteer, variants tested, results reported honestly with N.
 - [cinematic-book-trailer](cinematic-book-trailer/SKILL.md) — Turn a book into a 45-60 second cinematic trailer: one haunting question, place as character, evidence props, an end card that sells quietly.
+- [elemental-song](elemental-song/SKILL.md) — Build a song elementally, layer by layer: pulse, bass, harmony, melody, lyric, voice, texture, arrangement, with regional hip-hop fluency.
 - [class-cheat-sheet](class-cheat-sheet/SKILL.md) — Turn any lesson plan into a student cheat sheet that works live in the room: every prompt copy-paste ready, one must-do per segment, plain-text chunks for phones and chat, a printable handout spec, and assignment plus next-lesson prep on the last page.
 - [content-system](content-system/SKILL.md) — Run a repeatable content series in house voice and colors, planned by quarter, drafts staged in batches for one approval.
 - [creative-assets](creative-assets/SKILL.md) — Produce creative assets on-standard: brief from style brief, reference-first generation, exact-text checking, depiction audit, variants scored against rubric, assets filed with provenance.
